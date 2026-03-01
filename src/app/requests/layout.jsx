@@ -48,10 +48,11 @@ export default function DashboardLayout({ children }) {
                 <nav className="flex-1 space-y-2">
                     {[
                         { name: "Community Dashboard", href: "/dashboard" },
-                        { name: "Requests", href: "/dashboard/requests" },
+                        { name: "Requests", href: "/requests" },
                         { name: "Contributors", href: "#" },
                         { name: "Coins", href: "#" },
-                        { name: "Pools", href: "#" }
+                        { name: "Pools", href: "#" },
+                        { name: "Settings", href: "#" }
                     ].map((item) => (
                         <Link
                             key={item.name}
